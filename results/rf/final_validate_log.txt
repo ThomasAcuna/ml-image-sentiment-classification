@@ -1,0 +1,14 @@
+
+===== image: validating combined settings (100 trees each) =====
+  baseline                     val 0.2820   (192s)
+  no-bootstrap, leaf 5         val 0.3035   (82s)
+  no-bootstrap, leaf 5, 0.1    val 0.2955   (172s)
+  no-bootstrap, leaf 5, 0.2    val 0.2792   (334s)
+  -> best: no-bootstrap, leaf 5 (0.3035)
+
+===== sentiment: validating combined settings (100 trees each) =====
+  baseline                     val 0.6075   (55s)
+  0.1, leaf 20                 val 0.5983   (53s)
+  0.1, leaf 20, no-bootstrap   val 0.5908   (49s)
+  0.1, leaf 20, entropy        val 0.6033   (54s)
+  -> best: baseline (0.6075)

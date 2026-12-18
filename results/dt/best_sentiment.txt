@@ -1,0 +1,8 @@
+Best Decision Tree on sentiment (highest validation accuracy)
+settings: {'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 1, 'min_samples_split': 2}
+validation accuracy: 0.4988
+
+per-class accuracy:
+  Negative  0.632
+  Neutral   0.300
+  Positive  0.564

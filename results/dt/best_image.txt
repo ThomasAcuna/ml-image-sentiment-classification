@@ -1,0 +1,18 @@
+Best Decision Tree on image (highest validation accuracy)
+settings: {'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 50}
+validation accuracy: 0.1245
+
+5 hardest classes:  9 (0.01), 29 (0.03), 17 (0.03), 31 (0.03), 35 (0.04)
+5 easiest classes:  46 (0.55), 5 (0.44), 2 (0.34), 48 (0.28), 45 (0.25)
+
+most confused pairs (true -> predicted: count):
+  12 -> 25: 13
+  2 -> 3: 12
+  3 -> 4: 10
+  28 -> 16: 9
+  4 -> 2: 9
+  27 -> 13: 8
+  29 -> 14: 8
+  25 -> 12: 8
+  2 -> 4: 8
+  4 -> 3: 8

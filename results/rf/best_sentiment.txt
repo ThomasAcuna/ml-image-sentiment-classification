@@ -1,0 +1,8 @@
+Best Random Forest on sentiment (highest validation accuracy)
+settings: {'n_trees': 200, 'max_features': 'sqrt', 'bootstrap': True, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 1}
+validation accuracy: 0.6012
+
+per-class accuracy:
+  Negative  0.703
+  Neutral   0.492
+  Positive  0.609

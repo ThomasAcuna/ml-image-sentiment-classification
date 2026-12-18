@@ -1,0 +1,21 @@
+  image: seed 1/10 done
+  image: seed 2/10 done
+  image: seed 3/10 done
+  image: seed 4/10 done
+  image: seed 5/10 done
+  image: seed 6/10 done
+  image: seed 7/10 done
+  image: seed 8/10 done
+  image: seed 9/10 done
+  image: seed 10/10 done
+  sentiment: seed 1/10 done
+  sentiment: seed 2/10 done
+  sentiment: seed 3/10 done
+  sentiment: seed 4/10 done
+  sentiment: seed 5/10 done
+  sentiment: seed 6/10 done
+  sentiment: seed 7/10 done
+  sentiment: seed 8/10 done
+  sentiment: seed 9/10 done
+  sentiment: seed 10/10 done
+Saved /Users/doraid/Documents/FALL2026/COMP472/COMP472_Project/submissions/submission_nn.csv  -> upload this to Kaggle

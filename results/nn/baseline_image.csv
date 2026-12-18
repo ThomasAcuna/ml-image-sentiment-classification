@@ -1,0 +1,2 @@
+task,train_acc,val_acc,best_epoch,seconds
+image,0.700375,0.3085,10,7.906536340713501

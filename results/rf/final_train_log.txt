@@ -1,0 +1,65 @@
+
+===== image: final forest =====
+  settings: no-bootstrap, leaf 5 {'max_features': 'sqrt', 'bootstrap': False, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 5}, 300 trees
+  training on all 20000 labelled rows (validation accuracy was 0.3035)
+  10/300 trees (10s)
+  20/300 trees (21s)
+  30/300 trees (31s)
+  40/300 trees (41s)
+  50/300 trees (51s)
+  60/300 trees (62s)
+  70/300 trees (72s)
+  80/300 trees (82s)
+  90/300 trees (92s)
+  100/300 trees (102s)
+  110/300 trees (112s)
+  120/300 trees (123s)
+  130/300 trees (133s)
+  140/300 trees (143s)
+  150/300 trees (153s)
+  160/300 trees (163s)
+  170/300 trees (174s)
+  180/300 trees (184s)
+  190/300 trees (194s)
+  200/300 trees (204s)
+  210/300 trees (214s)
+  220/300 trees (225s)
+  230/300 trees (235s)
+  240/300 trees (245s)
+  250/300 trees (256s)
+  260/300 trees (266s)
+  270/300 trees (276s)
+  280/300 trees (286s)
+  290/300 trees (297s)
+  300/300 trees (307s)
+  trained in 307s
+  5000 test predictions saved to results/rf_test_pred_image.csv
+  predicted classes: min 26 / max 226 per class
+
+===== sentiment: final forest =====
+  settings: baseline {'max_features': 'sqrt', 'bootstrap': True, 'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 1}, 200 trees
+  training on all 12000 labelled rows (validation accuracy was 0.6075)
+  10/200 trees (7s)
+  20/200 trees (14s)
+  30/200 trees (21s)
+  40/200 trees (28s)
+  50/200 trees (35s)
+  60/200 trees (42s)
+  70/200 trees (49s)
+  80/200 trees (56s)
+  90/200 trees (62s)
+  100/200 trees (69s)
+  110/200 trees (76s)
+  120/200 trees (83s)
+  130/200 trees (90s)
+  140/200 trees (97s)
+  150/200 trees (105s)
+  160/200 trees (112s)
+  170/200 trees (120s)
+  180/200 trees (127s)
+  190/200 trees (134s)
+  200/200 trees (141s)
+  trained in 141s
+  OOB accuracy (no validation set any more): 0.5883
+  5000 test predictions saved to results/rf_test_pred_sentiment.csv
+  predicted classes: min 1165 / max 2484 per class

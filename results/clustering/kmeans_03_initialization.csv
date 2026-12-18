@@ -1,0 +1,3 @@
+k,initialization,n_init,max_iter,random_state,inertia,ari,nmi,iterations,time_seconds,dataset,normalization
+3,random,5,100,42,315418.76607840904,0.019253728308298766,0.01824315496837367,32,29.876,sentiment,none
+3,kmeans++,5,100,42,315418.9608889832,0.019138328592232343,0.018186330505457888,26,34.215,sentiment,none

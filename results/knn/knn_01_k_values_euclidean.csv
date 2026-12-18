@@ -1,0 +1,11 @@
+dataset,k,distance_metric,weighted_voting,normalized,accuracy
+image,1,euclidean,False,False,0.53075
+image,3,euclidean,False,False,0.4265
+image,5,euclidean,False,False,0.42
+image,10,euclidean,False,False,0.388
+image,20,euclidean,False,False,0.35275
+sentiment,1,euclidean,False,False,0.50125
+sentiment,3,euclidean,False,False,0.5270833333333333
+sentiment,5,euclidean,False,False,0.53875
+sentiment,10,euclidean,False,False,0.5491666666666667
+sentiment,20,euclidean,False,False,0.5745833333333333

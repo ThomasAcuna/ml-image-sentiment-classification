@@ -1,0 +1,5 @@
+name,val_acc,seconds,params
+baseline,0.6075,55,"{""max_features"": ""sqrt"", ""bootstrap"": true, ""criterion"": ""gini"", ""max_depth"": null, ""min_samples_leaf"": 1}"
+"0.1, leaf 20",0.5983,53,"{""max_features"": 0.1, ""bootstrap"": true, ""criterion"": ""gini"", ""max_depth"": null, ""min_samples_leaf"": 20}"
+"0.1, leaf 20, no-bootstrap",0.5908,49,"{""max_features"": 0.1, ""bootstrap"": false, ""criterion"": ""gini"", ""max_depth"": null, ""min_samples_leaf"": 20}"
+"0.1, leaf 20, entropy",0.6033,54,"{""max_features"": 0.1, ""bootstrap"": true, ""criterion"": ""entropy"", ""max_depth"": null, ""min_samples_leaf"": 20}"
